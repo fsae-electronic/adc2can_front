@@ -1,5 +1,7 @@
 # TMS570 ADC2CAN Front ECU
 
+Parte del proyecto [Formula SAE Electric ECU](https://fsae-electronic.github.io/fsae-ecu/) del ITBA. En el sitio estan las placas, los videos y los resultados de los ensayos.
+
 Firmware para la ECU ADC2CAN delantera basada en TI TMS570LS1224. El proyecto toma senales analogicas, aplica conversiones y calibraciones, y publica los datos por CAN para el resto de la red del auto.
 
 El punto de entrada activo es [source/sys_main.c](source/sys_main.c).
